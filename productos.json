@@ -1075,7 +1075,24 @@
       "estrellas": 5,
       "stock": 1,
       "desc": "Aretes artesanales tejidos a mano en cuentas con caída de flecos en tonos azules intensos y negros, inspirados en el ave chamón y en la naturaleza de Tierradentro, Inzá – Cauca. Chariana Artesanal.",
-      "i18n": {}
+      "i18n": {
+        "en": {
+          "nombre": "Chamón Earrings — Tierradentro Collection",
+          "desc": "Handwoven beaded earrings with fringe drop in deep blue and black tones, inspired by the chamon bird and the nature of Tierradentro, Inzá – Cauca. Chariana Artesanal."
+        },
+        "it": {
+          "nombre": "Orecchini Chamón — Collezione Tierradentro",
+          "desc": "Orecchini artigianali realizzati a mano con perline e frange pendenti nei toni del blu intenso e del nero, ispirati al pettirosso e alla natura di Tierradentro, Inzá – Cauca. Chariana Artesanal."
+        },
+        "fr": {
+          "nombre": "Boucles d’oreilles Chamón — Collection Tierradentro",
+          "desc": "Boucles d'oreilles artisanales tissées à la main en perles avec des franges tombantes dans des tons de bleu intense et de noir, inspirées du chardonneret et de la nature de Tierradentro, Inzá – Cauca. Chariana Artesanal."
+        },
+        "pt": {
+          "nombre": "Brincos Chamón – Coleção Tierradentro",
+          "desc": "Brincos artesanais tecidos à mão com contas e franjas pendentes em tons de azul intenso e preto, inspirados no pássaro chamón e na natureza de Tierradentro, Inzá – Cauca. Chariana Artesanal."
+        }
+      }
     },
     {
       "id": 51,
