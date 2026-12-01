@@ -1306,7 +1306,24 @@
       "estrellas": 5,
       "stock": 0,
       "desc": "Conjunto artesanal tejido a mano compuesto por un par de aretes con base circular dorada y un collar con cadena dorada de esferas pequeñas y dije central circular calado; ambas piezas combinan mostacillas azul intenso, cuentas facetadas azul claro y detalles de mostacillas y canutillos dorados. Chariana Artesanal.",
-      "i18n": {}
+      "i18n": {
+        "en": {
+          "nombre": "Mediterranean Blue Hoops — Chariana Artesanal",
+          "desc": "Handcrafted woven set consisting of a pair of earrings with a gold-tone circular base and a necklace with a gold-tone chain of small beads and a central circular openwork pendant. Both pieces feature deep blue seed beads, light blue faceted beads, and gold-tone seed bead and bugle bead details. Chariana Artesanal."
+        },
+        "it": {
+          "nombre": "Orecchini a cerchio Blu Mediterraneo — Chariana Artesanal",
+          "desc": "Set artigianale tessuto a mano composto da un paio di orecchini con base circolare dorata e una collana con catena dorata di piccole sfere e ciondolo centrale circolare traforato; entrambi i pezzi combinano perline blu intenso, perline sfaccettate azzurre e dettagli di perline e tubetti dorati. Chariana Artesanal."
+        },
+        "fr": {
+          "nombre": "Créoles Bleu Méditerranée — Chariana Artesanal",
+          "desc": "Ensemble artisanal tissé à la main composé d'une paire de boucles d'oreilles avec une base circulaire dorée et d'un collier avec une chaîne dorée ornée de petites sphères et d'un pendentif central circulaire ajouré. Les deux pièces combinent des perles de rocaille bleu intense, des perles à facettes bleu clair et des détails de perles de rocaille et de perles bugles dorées. Chariana Artesanal."
+        },
+        "pt": {
+          "nombre": "Argolas Azul Mediterrâneo — Chariana Artesanal",
+          "desc": "Conjunto artesanal tecido à mão composto por um par de brincos com base circular dourada e um colar com corrente dourada de pequenas esferas e pingente central circular vazado; ambas as peças combinam miçangas azuis intensas, contas facetadas azuis-claras e detalhes de miçangas e canutilhos dourados. Chariana Artesanal."
+        }
+      }
     },
     {
       "id": 90,
