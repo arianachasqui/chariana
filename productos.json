@@ -1168,7 +1168,7 @@
     },
     {
       "id": 68,
-      "nombre": "Aretes artesanales tejidos a mano con un topo superior en mostacilla dorada y un colgante calado con puntas, combinando cuentas facetadas y mostacillas en tono verde agua con detalles en mostacilla dorada. Chariana Artesanal",
+      "nombre": "Aretes Gris Artesanal",
       "col": "contemporanea",
       "cat": "Aretes",
       "precio": 38000,
@@ -1178,7 +1178,24 @@
       "estrellas": 5,
       "stock": 5,
       "desc": "Aretes artesanales tejidos a mano con un topo superior en mostacilla negra y un colgante calado con puntas, elaborados con murano y mostacilla gris oscura y cuentas facetadas con destellos tornasolados",
-      "i18n": {}
+      "i18n": {
+        "en": {
+          "nombre": "Handcrafted Gray Earrings",
+          "desc": "Handwoven artisan earrings with a top section in black seed beads and an openwork pendant with points, made with Murano glass, dark gray seed beads, and faceted beads with iridescent sparkles."
+        },
+        "it": {
+          "nombre": "Orecchini Grigio Artigianali",
+          "desc": "Orecchini artigianali tessuti a mano con una parte superiore in perline nere e un ciondolo traforato con punte, realizzati con vetro di Murano e perline grigio scuro e perline sfaccettate con riflessi iridescenti"
+        },
+        "fr": {
+          "nombre": "Boucles d'oreilles grises artisanales",
+          "desc": "Boucles d’oreilles artisanales tissées à la main avec un haut en perles de rocaille noires et un pendentif ajouré à pointes, réalisées en verre de Murano et en perles de rocaille gris foncé et en perles à facettes aux reflets irisés."
+        },
+        "pt": {
+          "nombre": "Brincos cinza artesanais",
+          "desc": "Brincos artesanais tecidos à mão com um topo em miçangas pretas e um pingente vazado com pontas, feitos com murano e miçangas cinza-escuras e contas facetadas com brilhos iridescentes."
+        }
+      }
     },
     {
       "id": 92,
