@@ -1838,6 +1838,20 @@
       "stock": 5,
       "desc": "",
       "i18n": {}
+    },
+    {
+      "id": 85,
+      "nombre": "Set flores hermosas",
+      "col": "contemporanea",
+      "cat": "Aretes",
+      "precio": 35000,
+      "precioOld": null,
+      "img": "prod-85-mwvjk4a1.jpg",
+      "badge": "nuevo",
+      "estrellas": 5,
+      "stock": 57,
+      "desc": "Pulsera artesanal tejidos a mano con topo redondo y colgante floral en relieve con centro de rosa nacarada blanca, elaborados con mostacillas blancas y doradas. Chariana Artesanal",
+      "i18n": {}
     }
   ],
   "textos": {
@@ -1935,20 +1949,6 @@
       "precio": 0,
       "precioOld": null,
       "img": "prod-82-mwvjk4a1.jpg",
-      "badge": "nuevo",
-      "estrellas": 5,
-      "stock": 5,
-      "desc": "",
-      "i18n": {}
-    },
-    {
-      "id": 85,
-      "nombre": "",
-      "col": "tierradentro",
-      "cat": "Aretes",
-      "precio": 0,
-      "precioOld": null,
-      "img": "prod-85-mwvjk4a1.jpg",
       "badge": "nuevo",
       "estrellas": 5,
       "stock": 5,
