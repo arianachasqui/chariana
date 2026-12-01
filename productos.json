@@ -1649,6 +1649,37 @@
       "stock": 1,
       "desc": "Conjunto artesanal tejido a mano compuesto por una pulsera con diseño geométrico de triángulos y franjas y un par de aretes con relieve tipo racimo, elaborados con mostacillas en tonos verde oscuro, vino y dorado, con remate de cierre en esfera tejida café. Chariana Artesanal",
       "i18n": {}
+    },
+    {
+      "id": 81,
+      "nombre": "Girasoles 3D — Chariana Artesanal",
+      "col": "contemporanea",
+      "cat": "Aretes",
+      "precio": 65000,
+      "precioOld": 70000,
+      "img": "prod-81-mwvjk4a1.jpg",
+      "badge": "nuevo",
+      "estrellas": 5,
+      "stock": 1,
+      "desc": "Aretes artesanales tejidos a mano con topo ovalado de madera oscura y colgante floral en relieve con pétalos en mostacillas amarillas y centro en mostacillas café, unidos por un enlace tejido. Chariana Artesanal",
+      "i18n": {
+        "en": {
+          "nombre": "3D Sunflowers — Chariana Artesanal",
+          "desc": "Handwoven artisan earrings featuring an oval dark wood stud and an embossed floral pendant with yellow seed bead petals and a brown seed bead center, connected by a woven link. Chariana Artesanal"
+        },
+        "it": {
+          "nombre": "Girasoli 3D — Chariana Artesanal",
+          "desc": "Orecchini artigianali intrecciati a mano con perno ovale in legno scuro e ciondolo floreale in rilievo con petali in perline gialle e centro in perline marroni, uniti da un anello intrecciato. Chariana Artesanal"
+        },
+        "fr": {
+          "nombre": "Tournesols 3D — Chariana Artesanal",
+          "desc": "Boucles d'oreilles artisanales tissées à la main avec un cabochon ovale en bois foncé et un pendentif floral en relief avec des pétales en perles de rocaille jaunes et un centre en perles de rocaille marron, reliés par un lien tissé. Chariana Artesanal"
+        },
+        "pt": {
+          "nombre": "Girassóis 3D — Chariana Artesanal",
+          "desc": "Brincos artesanais tecidos à mão com topo oval de madeira escura e pingente floral em relevo com pétalas de miçangas amarelas e centro de miçangas marrons, unidos por um elo tecido. Chariana Artesanal"
+        }
+      }
     }
   ],
   "textos": {
@@ -1760,20 +1791,6 @@
       "precio": 0,
       "precioOld": null,
       "img": "prod-80-mwvjk4a1.jpg",
-      "badge": "nuevo",
-      "estrellas": 5,
-      "stock": 5,
-      "desc": "",
-      "i18n": {}
-    },
-    {
-      "id": 81,
-      "nombre": "",
-      "col": "tierradentro",
-      "cat": "Aretes",
-      "precio": 0,
-      "precioOld": null,
-      "img": "prod-81-mwvjk4a1.jpg",
       "badge": "nuevo",
       "estrellas": 5,
       "stock": 5,
