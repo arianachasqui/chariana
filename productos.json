@@ -1810,6 +1810,20 @@
       "stock": 1,
       "desc": "Conjunto artesanal tejido a mano compuesto por gargantilla rígida dorada con dije de mariposa y detalle de ala metálica dorada calada, acompañado de aretes en racimo, elaborados con mostacillas rojas, blancas y doradas. Chariana Artesanal.",
       "i18n": {}
+    },
+    {
+      "id": 91,
+      "nombre": "Flores 3D blancas — Chariana Artesanal",
+      "col": "contemporanea",
+      "cat": "Aretes",
+      "precio": 65000,
+      "precioOld": 70000,
+      "img": "prod-91-mwvjw5w9.jpg",
+      "badge": "nuevo",
+      "estrellas": 5,
+      "stock": 1,
+      "desc": "Aretes artesanales tejidos a mano con topo redondo y colgante floral en relieve con centro de rosa nacarada blanca, elaborados con mostacillas blancas y doradas. Chariana Artesanal",
+      "i18n": {}
     }
   ],
   "textos": {
@@ -1949,20 +1963,6 @@
       "precio": 0,
       "precioOld": null,
       "img": "prod-87-mwvjk4a1.jpg",
-      "badge": "nuevo",
-      "estrellas": 5,
-      "stock": 5,
-      "desc": "",
-      "i18n": {}
-    },
-    {
-      "id": 91,
-      "nombre": "",
-      "col": "tierradentro",
-      "cat": "Aretes",
-      "precio": 0,
-      "precioOld": null,
-      "img": "prod-91-mwvjw5w9.jpg",
       "badge": "nuevo",
       "estrellas": 5,
       "stock": 5,
