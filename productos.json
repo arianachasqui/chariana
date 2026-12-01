@@ -1824,6 +1824,20 @@
       "stock": 1,
       "desc": "Aretes artesanales tejidos a mano con topo redondo y colgante floral en relieve con centro de rosa nacarada blanca, elaborados con mostacillas blancas y doradas. Chariana Artesanal",
       "i18n": {}
+    },
+    {
+      "id": 87,
+      "nombre": "Brillos Cuadrados",
+      "col": "contemporanea",
+      "cat": "Aretes",
+      "precio": 35000,
+      "precioOld": 40000,
+      "img": "prod-87-mwvjk4a1.jpg",
+      "badge": "nuevo",
+      "estrellas": 5,
+      "stock": 5,
+      "desc": "",
+      "i18n": {}
     }
   ],
   "textos": {
@@ -1935,20 +1949,6 @@
       "precio": 0,
       "precioOld": null,
       "img": "prod-85-mwvjk4a1.jpg",
-      "badge": "nuevo",
-      "estrellas": 5,
-      "stock": 5,
-      "desc": "",
-      "i18n": {}
-    },
-    {
-      "id": 87,
-      "nombre": "",
-      "col": "tierradentro",
-      "cat": "Aretes",
-      "precio": 0,
-      "precioOld": null,
-      "img": "prod-87-mwvjk4a1.jpg",
       "badge": "nuevo",
       "estrellas": 5,
       "stock": 5,
