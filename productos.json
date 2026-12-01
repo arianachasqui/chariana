@@ -1137,7 +1137,24 @@
       "estrellas": 5,
       "stock": 5,
       "desc": "Topos artesanales de silueta cuadrada tejidos a mano con cuatro cristales centrales en tonos rosados y cobrizos, enmarcados con mostacillas doradas y un borde exterior en tonos calidos. Chariana Artesanal.",
-      "i18n": {}
+      "i18n": {
+        "en": {
+          "nombre": "Square Glitter Polka Dots — Chariana Artesanal",
+          "desc": "Handwoven square-shaped artisanal earrings with four central crystals in pink and copper tones, framed with gold-tone seed beads and an outer edge in warm tones. Chariana Artesanal."
+        },
+        "it": {
+          "nombre": "Pois Scintillanti Quadrati — Chariana Artesanal",
+          "desc": "Orecchini artigianali dalla silhouette quadrata, tessuti a mano con quattro cristalli centrali nei toni del rosa e del rame, incorniciati da perline dorate e con un bordo esterno nei toni caldi. Chariana Artesanal."
+        },
+        "fr": {
+          "nombre": "Pois Éclats Carrés — Chariana Artesanal",
+          "desc": "Broches artisanales à la silhouette carrée, tissées à la main, ornées de quatre cristaux centraux aux tons roses et cuivrés, encadrés de perles de rocaille dorées et d'une bordure extérieure aux tons chauds. Chariana Artesanal."
+        },
+        "pt": {
+          "nombre": "Poás Brilhos Quadrados — Chariana Artesanal",
+          "desc": "Brincos artesanais de silhueta quadrada, tecidos à mão, com quatro cristais centrais em tons de rosa e cobre, emoldurados com miçangas douradas e uma borda externa em tons quentes. Chariana Artesanal."
+        }
+      }
     },
     {
       "id": 60,
