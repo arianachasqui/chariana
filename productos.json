@@ -1044,7 +1044,24 @@
       "estrellas": 5,
       "stock": 1,
       "desc": "Aretes artesanales compuestos por un topo de madera marrón oscuro con borde festoneado y un tejido colgante en forma de gota elaborado con cuentas amarillas en el centro, delineado cálido y contorno en tono oscuro. Una pieza de acabado tejido a mano con presencia equilibrada y estética limpia. Chariana Artesanal.",
-      "i18n": {}
+      "i18n": {
+        "en": {
+          "nombre": "Three-Tier Feather Drop Earrings — Chariana Artesanal",
+          "desc": "Handcrafted earrings consisting of a dark brown wooden stud with a scalloped edge and a teardrop-shaped woven dangle featuring yellow beads in the center, a warm outline and a dark-colored contour. A hand-woven piece with a balanced look and a clean aesthetic. Chariana Artesanal."
+        },
+        "it": {
+          "nombre": "Orecchini pendenti Piume Trespiés — Chariana Artesanal",
+          "desc": "Orecchini artigianali composti da un bottone in legno marrone scuro con bordo smerlato e un pendente in tessuto a forma di goccia realizzato con perline gialle al centro, profilo caldo e contorno in tonalità scura. Un gioiello rifinito a mano con una presenza equilibrata e un'estetica pulita. Chariana Artesanal."
+        },
+        "fr": {
+          "nombre": "Boucles d’oreilles pendantes Plumes Trois pièces — Chariana Artesanal",
+          "desc": "Boucles d’oreilles artisanales composées d’un clou en bois marron foncé avec un bord festonné et d’un pendentif en tissu en forme de goutte orné de perles jaunes au centre, avec un contour aux tons chauds et un bord de couleur foncée. Une pièce aux finitions tissées à la main, à l’allure équilibrée et à l’esthétique épurée. Chariana Artesanal."
+        },
+        "pt": {
+          "nombre": "Brincos pendentes de penas Trespiés — Chariana Artesanal",
+          "desc": "Brincos artesanais compostos por um topo de madeira marrom-escuro com borda recortada e um pendente de tecido em forma de gota feito com contas amarelas no centro, contorno quente e acabamento em tom escuro. Uma peça com acabamento tecido à mão, de presença equilibrada e estética clean. Chariana Artesanal."
+        }
+      }
     },
     {
       "id": 55,
