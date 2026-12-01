@@ -108,13 +108,30 @@
       "col": "tierradentro",
       "cat": "Aretes",
       "precio": 48000,
-      "precioOld": null,
+      "precioOld": 55000,
       "img": "prod-15-mvyfkbcm.jpg",
-      "badge": "popular",
+      "badge": null,
       "estrellas": 5,
       "stock": 1,
       "desc": "Aretes tejidos a mano con mostacillas blancas, rojas y destellos dorados en forma de gota alargada, inspirados en la riqueza cultural y ancestral.",
-      "i18n": {}
+      "i18n": {
+        "en": {
+          "nombre": "Tierradentro Drops",
+          "desc": "Handwoven earrings with white and red seed beads and golden sparkles in an elongated teardrop shape, inspired by rich cultural and ancestral heritage."
+        },
+        "it": {
+          "nombre": "Gocce di Tierradentro",
+          "desc": "Orecchini intrecciati a mano con perline bianche, rosse e con riflessi dorati a forma di goccia allungata, ispirati alla ricchezza culturale e ancestrale."
+        },
+        "fr": {
+          "nombre": "Gouttes de Tierradentro",
+          "desc": "Boucles d’oreilles tissées à la main avec des perles blanches, rouges et des éclats dorés en forme de goutte allongée, inspirées de la richesse culturelle et ancestrale."
+        },
+        "pt": {
+          "nombre": "Gotas de Tierradentro",
+          "desc": "Brincos tecidos à mão com miçangas brancas, vermelhas e com brilhos dourados em forma de gota alongada, inspirados na riqueza cultural e ancestral."
+        }
+      }
     },
     {
       "id": 28,
