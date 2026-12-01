@@ -1240,11 +1240,28 @@
       "precio": 65000,
       "precioOld": 70000,
       "img": "prod-65-mwvjk4a1.jpg",
-      "badge": "nuevo",
+      "badge": null,
       "estrellas": 5,
       "stock": 1,
       "desc": "Aretes artesanales tejidos a mano con un topo superior en mostacillas blancas y doradas, unidos a una flor grande con relieve en mostacillas blancas y doradas y una cuenta central blanca con detalle de rosa. Chariana Artesanal.",
-      "i18n": {}
+      "i18n": {
+        "en": {
+          "nombre": "Maxi 3D Flowers — Chariana Artesanal",
+          "desc": "Handwoven artisan earrings with an upper section in white and gold seed beads, connected to a large embossed flower in white and gold seed beads and a central white bead with a pink detail. Chariana Artesanal."
+        },
+        "it": {
+          "nombre": "Maxi Fiori 3D — Chariana Artesanal",
+          "desc": "Orecchini artigianali tessuti a mano con una parte superiore in perline bianche e dorate, unite a un grande fiore in rilievo in perline bianche e dorate e una perlina centrale bianca con dettaglio rosa. Chariana Artesanal."
+        },
+        "fr": {
+          "nombre": "Maxi Fleurs 3D — Chariana Artesanal",
+          "desc": "Boucles d'oreilles artisanales tissées à la main avec un pompon supérieur en perles de rocaille blanches et dorées, reliées à une grande fleur en relief en perles de rocaille blanches et dorées et une perle centrale blanche avec un détail rose. Chariana Artesanal."
+        },
+        "pt": {
+          "nombre": "Maxi Flores 3D — Chariana Artesanal",
+          "desc": "Brincos artesanais tecidos à mão com um topo em miçangas brancas e douradas, unidos a uma grande flor com relevo em miçangas brancas e douradas e uma conta central branca com detalhe rosa. Chariana Artesanal."
+        }
+      }
     },
     {
       "id": 88,
