@@ -1968,20 +1968,6 @@
       "stock": 5,
       "desc": "",
       "i18n": {}
-    },
-    {
-      "id": 96,
-      "nombre": "",
-      "col": "tierradentro",
-      "cat": "Aretes",
-      "precio": 0,
-      "precioOld": null,
-      "img": "prod-96-mwxiq3i1.jpg",
-      "badge": "nuevo",
-      "estrellas": 5,
-      "stock": 5,
-      "desc": "",
-      "i18n": {}
     }
   ],
   "categorias": [
