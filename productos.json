@@ -1770,6 +1770,32 @@
           "i18n": {}
         }
       ]
+    },
+    {
+      "id": 84,
+      "nombre": "Set Pulsera Tutifruti",
+      "col": "contemporanea",
+      "cat": "Pulseras",
+      "precio": 45000,
+      "precioOld": 50000,
+      "img": "prod-84-mwvjk4a1.jpg",
+      "badge": "nuevo",
+      "estrellas": 5,
+      "stock": 4,
+      "desc": "Conjunto artesanal tejido a mano compuesto por una pulsera ondulada con remate de esfera tejida y un par de aretes con relieve tipo racimo, elaborados con mostacillas blancas, doradas y multicolor. Chariana Artesanal",
+      "i18n": {},
+      "opciones": [
+        {
+          "nombre": "Color",
+          "valores": [
+            "Verde",
+            "Azul",
+            "Beige",
+            "Blanco"
+          ],
+          "i18n": {}
+        }
+      ]
     }
   ],
   "textos": {
@@ -1895,20 +1921,6 @@
       "precio": 0,
       "precioOld": null,
       "img": "prod-82-mwvjk4a1.jpg",
-      "badge": "nuevo",
-      "estrellas": 5,
-      "stock": 5,
-      "desc": "",
-      "i18n": {}
-    },
-    {
-      "id": 84,
-      "nombre": "",
-      "col": "tierradentro",
-      "cat": "Aretes",
-      "precio": 0,
-      "precioOld": null,
-      "img": "prod-84-mwvjk4a1.jpg",
       "badge": "nuevo",
       "estrellas": 5,
       "stock": 5,
