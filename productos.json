@@ -1013,7 +1013,24 @@
       "estrellas": 5,
       "stock": 1,
       "desc": "Aretes artesanales con topo triangular en madera marrón oscuro y tejido colgante en forma de gota elaborado con cuentas crema en el centro y bordes en tonos café y ámbar dorado. Una pieza de acabado tejido a mano con estética limpia y cálida. Chariana Artesanal.",
-      "i18n": {}
+      "i18n": {
+        "en": {
+          "nombre": "Bullfighter Feather Drop Earrings — Chariana Artesanal",
+          "desc": "Handcrafted earrings with a triangular stud in dark brown wood and a teardrop-shaped woven dangle made with cream-colored beads in the center and edges in shades of brown and golden amber. A handwoven piece with a clean, warm aesthetic. Chariana Artesanal."
+        },
+        "it": {
+          "nombre": "Orecchini pendenti Piume Toreador — Chariana Artesanal",
+          "desc": "Orecchini artigianali con perno triangolare in legno marrone scuro e pendente in tessuto a forma di goccia realizzato con perline color crema al centro e bordi nei toni del marrone e dell'ambra dorata. Un gioiello rifinito a mano con un'estetica pulita e calda. Chariana Artesanal."
+        },
+        "fr": {
+          "nombre": "Boucles d’oreilles pendantes Plumes Toreador — Chariana Artesanal",
+          "desc": "Boucles d'oreilles artisanales avec clou triangulaire en bois marron foncé et pendentif en tissu en forme de goutte, composé de perles crème au centre et de bords dans des tons café et ambre doré. Une pièce aux finitions tissées à la main, à l’esthétique épurée et chaleureuse. Chariana Artesanal."
+        },
+        "pt": {
+          "nombre": "Brincos pendentes de penas de toureiro — Chariana Artesanal",
+          "desc": "Brincos artesanais com topo triangular em madeira marrom-escura e pendente de tecido em forma de gota, feito com contas creme no centro e bordas em tons de marrom e âmbar dourado. Uma peça com acabamento tecido à mão, de estética clean e aconchegante. Chariana Artesanal."
+        }
+      }
     },
     {
       "id": 57,
