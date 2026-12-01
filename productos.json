@@ -1275,7 +1275,24 @@
       "estrellas": 5,
       "stock": 1,
       "desc": "Conjunto artesanal tejido a mano compuesto por un par de aretes con base dorada circular y un collar con cadena dorada de esferas pequeñas y dije central calado; ambas piezas combinan cuentas blancas perladas con destellos iridiscentes, mostacillas doradas y borde en mostacillas blancas. Chariana Artesanal.",
-      "i18n": {}
+      "i18n": {
+        "en": {
+          "nombre": "Pearl Set — Chariana Artesanal",
+          "desc": "Handwoven artisan set consisting of a pair of earrings with a circular gold-tone base and a necklace with a gold-tone chain featuring small beads and a central openwork pendant. Both pieces combine white pearl beads with iridescent sparkle, gold-tone seed beads, and a border of white seed beads. Chariana Artesanal."
+        },
+        "it": {
+          "nombre": "Set Perle — Chariana Artesanal",
+          "desc": "Set artigianale tessuto a mano composto da un paio di orecchini con base circolare dorata e una collana con catena dorata di piccole sfere e ciondolo centrale traforato; entrambi i pezzi combinano perline bianche perlate con riflessi iridescenti, perline dorate e bordo in perline bianche. Chariana Artesanal."
+        },
+        "fr": {
+          "nombre": "Ensemble Perlé — Chariana Artesanal",
+          "desc": "Ensemble artisanal tissé à la main composé d’une paire de boucles d’oreilles avec une base dorée circulaire et d’un collier avec une chaîne dorée ornée de petites sphères et d’un pendentif central ajouré. Les deux pièces combinent des perles blanches nacrées aux reflets iridescents, des perles de rocaille dorées et un bord en perles de rocaille blanches. Chariana Artesanal."
+        },
+        "pt": {
+          "nombre": "Conjunto Perolado — Chariana Artesanal",
+          "desc": "Conjunto artesanal tecido à mão, composto por um par de brincos com base dourada circular e um colar com corrente dourada de pequenas esferas e pingente central vazado. Ambas as peças combinam contas brancas peroladas com brilhos iridescentes, miçangas douradas e borda em miçangas brancas. Chariana Artesanal."
+        }
+      }
     },
     {
       "id": 89,
