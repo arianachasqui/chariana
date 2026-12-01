@@ -1796,6 +1796,20 @@
           "i18n": {}
         }
       ]
+    },
+    {
+      "id": 80,
+      "nombre": "Set Mariposas — Chariana Artesanal",
+      "col": "contemporanea",
+      "cat": "Sets",
+      "precio": 65000,
+      "precioOld": 70000,
+      "img": "prod-80-mwvjk4a1.jpg",
+      "badge": "nuevo",
+      "estrellas": 5,
+      "stock": 1,
+      "desc": "Conjunto artesanal tejido a mano compuesto por gargantilla rígida dorada con dije de mariposa y detalle de ala metálica dorada calada, acompañado de aretes en racimo, elaborados con mostacillas rojas, blancas y doradas. Chariana Artesanal.",
+      "i18n": {}
     }
   ],
   "textos": {
@@ -1893,20 +1907,6 @@
       "precio": 0,
       "precioOld": null,
       "img": "prod-79-mwvjk4a1.jpg",
-      "badge": "nuevo",
-      "estrellas": 5,
-      "stock": 5,
-      "desc": "",
-      "i18n": {}
-    },
-    {
-      "id": 80,
-      "nombre": "",
-      "col": "tierradentro",
-      "cat": "Aretes",
-      "precio": 0,
-      "precioOld": null,
-      "img": "prod-80-mwvjk4a1.jpg",
       "badge": "nuevo",
       "estrellas": 5,
       "stock": 5,
