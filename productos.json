@@ -1106,7 +1106,24 @@
       "estrellas": 5,
       "stock": 1,
       "desc": "Aretes artesanales tejidos a mano en cuentas con caída de flecos en tonos blancos, negros, grises y destellos celestes, inspirados en el ave tijereta y en la naturaleza, cultura e identidad de Tierradentro, Inzá – Cauca. Chariana Artesanal.",
-      "i18n": {}
+      "i18n": {
+        "en": {
+          "nombre": "Earwig Earrings — Tierradentro Collection",
+          "desc": "Handwoven beaded earrings with fringe drops in shades of white, black, gray, and light blue, inspired by the scissor-tailed flycatcher and by the nature, culture, and identity of Tierradentro, Inzá – Cauca. Chariana Artesanal."
+        },
+        "it": {
+          "nombre": "Orecchini Tijereta — Collezione Tierradentro",
+          "desc": "Orecchini artigianali realizzati a mano con perline e frange pendenti nei toni del bianco, del nero, del grigio e con riflessi azzurri, ispirati all'uccello forbice e alla natura, alla cultura e all'identità di Tierradentro, Inzá – Cauca. Chariana Artesanal."
+        },
+        "fr": {
+          "nombre": "Boucles d’oreilles Perce-oreille — Collection Tierradentro",
+          "desc": "Boucles d'oreilles artisanales tissées à la main en perles avec des franges dans des tons blancs, noirs, gris et avec des reflets bleu ciel, inspirées de l'oiseau tijereta et de la nature, de la culture et de l'identité de Tierradentro, Inzá – Cauca. Chariana Artesanal."
+        },
+        "pt": {
+          "nombre": "Brincos Tijereta – Coleção Tierradentro",
+          "desc": "Brincos artesanais tecidos à mão com contas e franjas pendentes em tons de branco, preto, cinza e toques de azul-celeste, inspirados no pássaro tesoura e na natureza, cultura e identidade de Tierradentro, Inzá – Cauca. Chariana Artesanal."
+        }
+      }
     },
     {
       "id": 59,
