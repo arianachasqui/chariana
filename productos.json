@@ -982,7 +982,24 @@
       "estrellas": 5,
       "stock": 3,
       "desc": "Aretes artesanales tejidos a mano con mostacillas en tonos rojos intensos y negros que delinean su silueta alargada con un topo superior a juego. Un diseño de contraste marcado y tejido detallado que aporta presencia y carácter a cualquier look. Chariana Artesanal.",
-      "i18n": {}
+      "i18n": {
+        "en": {
+          "nombre": "Crimson and Black Drop Earrings — Chariana Artesanal",
+          "desc": "Handwoven artisan earrings with seed beads in deep red and black tones that outline their elongated silhouette with a matching top stud. A design with striking contrast and detailed weaving that adds presence and character to any look. Chariana Artesanal."
+        },
+        "it": {
+          "nombre": "Orecchini pendenti color cremisi e nero — Chariana Artesanal",
+          "desc": "Orecchini artigianali tessuti a mano con perline in tonalità rosso intenso e nero che ne delineano la silhouette allungata con un topolino superiore coordinato. Un design con un forte contrasto e una lavorazione dettagliata che conferisce presenza e carattere a qualsiasi look. Chariana Artesanal."
+        },
+        "fr": {
+          "nombre": "Boucles d'oreilles pendantes cramoisies et noires — Chariana Artesanal",
+          "desc": "Boucles d’oreilles artisanales tissées à la main avec des perles de rocaille dans des tons rouges vifs et noirs qui soulignent leur silhouette allongée, avec un fermoir supérieur assorti. Un design aux contrastes marqués et un tissage détaillé qui apportent présence et caractère à n’importe quelle tenue. Chariana Artesanal."
+        },
+        "pt": {
+          "nombre": "Brincos pendentes carmesim e preto — Chariana Artesanal",
+          "desc": "Brincos artesanais tecidos à mão com contas em tons de vermelho intenso e preto que delineiam sua silhueta alongada com um topo superior combinando. Um design com contraste marcante e tecido detalhado que confere presença e personalidade a qualquer look. Chariana Artesanal."
+        }
+      }
     },
     {
       "id": 58,
