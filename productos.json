@@ -1213,7 +1213,24 @@
       "estrellas": 5,
       "stock": 5,
       "desc": "Topos artesanales con relieve tipo flor tejidos a mano en mostacillas con un centro de mostacillas doradas. Chariana",
-      "i18n": {}
+      "i18n": {
+        "en": {
+          "nombre": "3D Floral Dots in Other Colors",
+          "desc": "Handcrafted hairpins with floral-style relief, hand-woven with seed beads and featuring a center of gold-tone seed beads. Chariana"
+        },
+        "it": {
+          "nombre": "Pois Fiori 3D in altri colori",
+          "desc": "Copricapo artigianali con rilievo a forma di fiore, tessuti a mano con perline e con un centro di perline dorate. Chariana"
+        },
+        "fr": {
+          "nombre": "Tissus à pois et fleurs 3D dans d’autres coloris",
+          "desc": "Boutons de manchette artisanaux avec motif floral en relief, tissés à la main en perles de rocaille avec un centre en perles de rocaille dorées. Chariana"
+        },
+        "pt": {
+          "nombre": "Poás de flores 3D em outras cores",
+          "desc": "Brincos artesanais com relevo tipo flor, tecidos à mão com miçangas e um centro de miçangas douradas. Chariana"
+        }
+      }
     },
     {
       "id": 65,
