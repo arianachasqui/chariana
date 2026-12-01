@@ -1746,6 +1746,30 @@
           "desc": "Brincos artesanais tecidos à mão com topo oval de madeira escura e pingente floral em relevo com pétalas de miçangas amarelas e centro de miçangas marrons, unidos por um elo tecido. Chariana Artesanal"
         }
       }
+    },
+    {
+      "id": 83,
+      "nombre": "Mariposas  Caladas",
+      "col": "contemporanea",
+      "cat": "Aretes",
+      "precio": 55000,
+      "precioOld": 60000,
+      "img": "prod-83-mwvjk4a1.jpg",
+      "badge": "nuevo",
+      "estrellas": 5,
+      "stock": 2,
+      "desc": "Aretes artesanales tejidos a mano en forma de mariposa con gancho dorado y detalle de ala metálica dorada calada, elaborados con mostacillas rojas, rosa claro y plateadas. Chariana Artesanal",
+      "i18n": {},
+      "opciones": [
+        {
+          "nombre": "Color",
+          "valores": [
+            "Azul",
+            "Rojo"
+          ],
+          "i18n": {}
+        }
+      ]
     }
   ],
   "textos": {
@@ -1871,20 +1895,6 @@
       "precio": 0,
       "precioOld": null,
       "img": "prod-82-mwvjk4a1.jpg",
-      "badge": "nuevo",
-      "estrellas": 5,
-      "stock": 5,
-      "desc": "",
-      "i18n": {}
-    },
-    {
-      "id": 83,
-      "nombre": "",
-      "col": "tierradentro",
-      "cat": "Aretes",
-      "precio": 0,
-      "precioOld": null,
-      "img": "prod-83-mwvjk4a1.jpg",
       "badge": "nuevo",
       "estrellas": 5,
       "stock": 5,
