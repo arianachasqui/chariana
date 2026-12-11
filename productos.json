@@ -1972,6 +1972,46 @@
           "desc": "Boucles d’oreilles artisanales tissées à la main avec un motif carré en relief et un pendentif circulaire ajouré volumineux, confectionnées avec des perles de rocaille dorées et orange corail, ainsi que des perles de Murano facettées brillantes. Chariana Artesanal"
         }
       }
+    },
+    {
+      "id": 102,
+      "nombre": "Set  Hojas Contraste — Chariana Artesanal",
+      "col": "contemporanea",
+      "cat": "Sets",
+      "precio": 60000,
+      "precioOld": 65000,
+      "img": "prod-102-mxiejq3o.jpg",
+      "badge": "nuevo",
+      "estrellas": 5,
+      "stock": 2,
+      "desc": "Conjunto artesanal tejido a mano compuesto por cadena fina dorada con dije colgante en forma de hojas alargadas y par de aretes colgantes con topo cuadrado en relieve, elaborados con mostacillas blancas, negras y doradas. Chariana Artesanal",
+      "i18n": {
+        "en": {
+          "nombre": "Contrast Leaves Set — Chariana Artesanal",
+          "desc": "Handcrafted set consisting of a fine gold-tone chain with a pendant featuring elongated leaves and a pair of drop earrings with an embossed square stud, made with white, black and gold-tone beads. Chariana Artesanal"
+        },
+        "it": {
+          "nombre": "Set  Foglie a Contrasto — Chariana Artesanal",
+          "desc": "Set artigianale tessuto a mano composto da una catenina sottile dorata con ciondolo a forma di foglie allungate e un paio di orecchini pendenti con perno quadrato in rilievo, realizzati con perline bianche, nere e dorate. Chariana Artesanal"
+        },
+        "fr": {
+          "nombre": "Ensemble Feuilles Contrastées — Chariana Artesanal",
+          "desc": "Ensemble artisanal tissé à la main composé d'une chaîne fine dorée avec un pendentif en forme de feuilles allongées et d'une paire de boucles d'oreilles pendantes avec un fermoir carré en relief, réalisées avec des perles blanches, noires et dorées. Chariana Artesanal"
+        },
+        "pt": {
+          "nombre": "Conjunto de folhas em contraste — Chariana Artesanal",
+          "desc": "Conjunto artesanal tecido à mão, composto por corrente fina dourada com pingente em forma de folhas alongadas e par de brincos pendentes com topo quadrado em relevo, confeccionados com contas brancas, pretas e douradas. Chariana Artesanal"
+        }
+      },
+      "opciones": [
+        {
+          "nombre": "Hojas Cafés  contraste",
+          "valores": [
+            "Cafe"
+          ],
+          "i18n": {}
+        }
+      ]
     }
   ],
   "textos": {
@@ -2027,20 +2067,6 @@
       "precio": 0,
       "precioOld": null,
       "img": "prod-101-mxiejq3o.jpg",
-      "badge": "nuevo",
-      "estrellas": 5,
-      "stock": 5,
-      "desc": "",
-      "i18n": {}
-    },
-    {
-      "id": 102,
-      "nombre": "",
-      "col": "tierradentro",
-      "cat": "Aretes",
-      "precio": 0,
-      "precioOld": null,
-      "img": "prod-102-mxiejq3o.jpg",
       "badge": "nuevo",
       "estrellas": 5,
       "stock": 5,
