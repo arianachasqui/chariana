@@ -2018,7 +2018,106 @@
       "pt": "Chariana Nova"
     }
   },
-  "borradores": [],
+  "borradores": [
+    {
+      "id": 101,
+      "nombre": "",
+      "col": "tierradentro",
+      "cat": "Aretes",
+      "precio": 0,
+      "precioOld": null,
+      "img": "prod-101-mxiejq3o.jpg",
+      "badge": "nuevo",
+      "estrellas": 5,
+      "stock": 5,
+      "desc": "",
+      "i18n": {}
+    },
+    {
+      "id": 102,
+      "nombre": "",
+      "col": "tierradentro",
+      "cat": "Aretes",
+      "precio": 0,
+      "precioOld": null,
+      "img": "prod-102-mxiejq3o.jpg",
+      "badge": "nuevo",
+      "estrellas": 5,
+      "stock": 5,
+      "desc": "",
+      "i18n": {}
+    },
+    {
+      "id": 103,
+      "nombre": "",
+      "col": "tierradentro",
+      "cat": "Aretes",
+      "precio": 0,
+      "precioOld": null,
+      "img": "prod-103-mxiejq3o.jpg",
+      "badge": "nuevo",
+      "estrellas": 5,
+      "stock": 5,
+      "desc": "",
+      "i18n": {}
+    },
+    {
+      "id": 104,
+      "nombre": "",
+      "col": "tierradentro",
+      "cat": "Aretes",
+      "precio": 0,
+      "precioOld": null,
+      "img": "prod-104-mxiejq3o.jpg",
+      "badge": "nuevo",
+      "estrellas": 5,
+      "stock": 5,
+      "desc": "",
+      "i18n": {}
+    },
+    {
+      "id": 105,
+      "nombre": "",
+      "col": "tierradentro",
+      "cat": "Aretes",
+      "precio": 0,
+      "precioOld": null,
+      "img": "prod-105-mxiejq3o.jpg",
+      "badge": "nuevo",
+      "estrellas": 5,
+      "stock": 5,
+      "desc": "",
+      "i18n": {}
+    },
+    {
+      "id": 106,
+      "nombre": "",
+      "col": "tierradentro",
+      "cat": "Aretes",
+      "precio": 0,
+      "precioOld": null,
+      "img": "prod-106-mxiejq3o.jpg",
+      "badge": "nuevo",
+      "estrellas": 5,
+      "stock": 5,
+      "desc": "",
+      "i18n": {}
+    },
+    {
+      "id": 107,
+      "nombre": "",
+      "col": "tierradentro",
+      "cat": "Aretes",
+      "precio": 0,
+      "precioOld": null,
+      "img": "prod-107-mxiejq3o.jpg",
+      "badge": "nuevo",
+      "estrellas": 5,
+      "stock": 5,
+      "desc": "",
+      "i18n": {}
+    }
+  ],
   "categorias": [
     {
       "nombre": "Aretes",
