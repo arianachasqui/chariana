@@ -2066,6 +2066,37 @@
           "desc": "Conjunto artesanal tecido à mão, composto por corrente fina dourada com pingente geométrico alongado e par de brincos pendentes com topo quadrado em relevo, confeccionados com miçangas brancas, pretas e douradas e detalhe central claro. Chariana Artesanal"
         }
       }
+    },
+    {
+      "id": 107,
+      "nombre": "Rombos Grafito — Chariana Artesanal",
+      "col": "contemporanea",
+      "cat": "Aretes",
+      "precio": 45000,
+      "precioOld": 48000,
+      "img": "prod-107-mxiejq3o.jpg",
+      "badge": "nuevo",
+      "estrellas": 5,
+      "stock": 1,
+      "desc": "Aretes artesanales tejidos a mano con topo cuadrado en relieve y colgante geométrico alargado tipo rombo, elaborados con mostacillas blancas, doradas, negras y gris metálico. Chariana Artesanal",
+      "i18n": {
+        "en": {
+          "nombre": "Graphite Diamonds — Chariana Artesanal",
+          "desc": "Handwoven artisan earrings with embossed square stud and elongated diamond-shaped geometric pendant, made with white, gold, black and metallic gray seed beads. Chariana Artesanal"
+        },
+        "it": {
+          "nombre": "Rombi Grafite — Chariana Artesanal",
+          "desc": "Orecchini artigianali tessuti a mano con perline quadrate in rilievo e pendente geometrico allungato a forma di rombo, realizzati con perline bianche, dorate, nere e grigio metallizzato. Chariana Artesanal"
+        },
+        "fr": {
+          "nombre": "Rhomboïdes graphite — Chariana Artesanal",
+          "desc": "Boucles d'oreilles artisanales tissées à la main avec clou carré en relief et pendentif géométrique allongé de type losange, confectionnées avec des perles blanches, dorées, noires et gris métallisé. Chariana Artesanal"
+        },
+        "pt": {
+          "nombre": "Losangos Grafite — Chariana Artesanal",
+          "desc": "Brincos artesanais tecidos à mão com topo quadrado em relevo e pingente geométrico alongado tipo losango, confeccionados com contas brancas, douradas, pretas e cinza metálico. Chariana Artesanal"
+        }
+      }
     }
   ],
   "textos": {
@@ -2149,20 +2180,6 @@
       "precio": 0,
       "precioOld": null,
       "img": "prod-106-mxiejq3o.jpg",
-      "badge": "nuevo",
-      "estrellas": 5,
-      "stock": 5,
-      "desc": "",
-      "i18n": {}
-    },
-    {
-      "id": 107,
-      "nombre": "",
-      "col": "tierradentro",
-      "cat": "Aretes",
-      "precio": 0,
-      "precioOld": null,
-      "img": "prod-107-mxiejq3o.jpg",
       "badge": "nuevo",
       "estrellas": 5,
       "stock": 5,
