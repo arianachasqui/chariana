@@ -2185,6 +2185,29 @@
           "desc": "Ensemble artisanal tissé à la main composé d'une chaîne fine dorée avec un pendentif ovale ajouré et d'une paire de boucles d'oreilles pendantes florales avec un crochet doré, réalisées avec des perles de rocaille beiges, dorées et des détails nacrés. Chariana Artesanal"
         }
       }
+    },
+    {
+      "id": 108,
+      "nombre": "Prendedor Corona Navidad — Chariana Artesanal",
+      "col": "contemporanea",
+      "cat": "Accesorios",
+      "precio": 25000,
+      "precioOld": 28000,
+      "img": "prod-108-mxifnm35.jpg",
+      "badge": "nuevo",
+      "estrellas": 5,
+      "stock": 5,
+      "desc": "Prendedor artesanal tejido a mano en forma de corona navideña con moño superior y murano facetada central, elaborado con perlas blancas, murano facetadas en tonos verdes y mostacillas doradas, rojas y verdes. Chariana Artesanal",
+      "i18n": {
+        "en": {
+          "nombre": "Christmas Wreath Brooch — Chariana Artesanal",
+          "desc": "Handcrafted brooch woven in the shape of a Christmas wreath with a bow at the top and a faceted Murano bead at the center, made with white pearls, faceted Murano beads in shades of green, and gold, red and green seed beads. Chariana Artesanal"
+        },
+        "it": {
+          "nombre": "Spilla Corona di Natale — Chariana Artesanal",
+          "desc": "Spilla artigianale tessuta a mano a forma di ghirlanda natalizia con fiocco superiore e murano sfaccettato al centro, realizzata con perle bianche, murano sfaccettato nei toni del verde e perline dorate, rosse e verdi. Chariana Artesanal"
+        }
+      }
     }
   ],
   "textos": {
@@ -2232,20 +2255,6 @@
     }
   },
   "borradores": [
-    {
-      "id": 108,
-      "nombre": "",
-      "col": "tierradentro",
-      "cat": "Aretes",
-      "precio": 0,
-      "precioOld": null,
-      "img": "prod-108-mxifnm35.jpg",
-      "badge": "nuevo",
-      "estrellas": 5,
-      "stock": 5,
-      "desc": "",
-      "i18n": {}
-    },
     {
       "id": 109,
       "nombre": "",
