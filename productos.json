@@ -1945,6 +1945,33 @@
           "desc": "Conjunto artesanal tecido à mão, composto por gargantilha rígida dourada com pingente floral em relevo e par de brincos pendentes com topo superior, confeccionados com contas rosadas, douradas e peroladas com centro facetado. Chariana Artesanal"
         }
       }
+    },
+    {
+      "id": 67,
+      "nombre": "Coronas Coral — Chariana Artesanal",
+      "col": "contemporanea",
+      "cat": "Aretes",
+      "precio": 38000,
+      "precioOld": 40000,
+      "img": "prod-67-mwvjk4a1.jpg",
+      "badge": "nuevo",
+      "estrellas": 5,
+      "stock": 5,
+      "desc": "Aretes artesanales tejidos a mano con topo cuadrado en relieve y colgante circular calado con volumen, elaborados con mostacillas doradas y naranja coral junto a muranos  facetados brillantes. Chariana Artesanal",
+      "i18n": {
+        "en": {
+          "nombre": "Coral Crowns — Chariana Artesanal",
+          "desc": "Handwoven artisan earrings featuring an embossed square stud and a voluminous openwork circular pendant, made with gold and coral-orange seed beads alongside shiny faceted Murano beads. Chariana Artesanal"
+        },
+        "it": {
+          "nombre": "Corone di corallo — Chariana Artesanal",
+          "desc": "Orecchini artigianali tessuti a mano con borchia quadrata in rilievo e ciondolo circolare traforato con volume, realizzati con perline dorate e arancione corallo insieme a murrine sfaccettate brillanti. Chariana Artesanal"
+        },
+        "fr": {
+          "nombre": "Couronnes de corail — Chariana Artesanal",
+          "desc": "Boucles d’oreilles artisanales tissées à la main avec un motif carré en relief et un pendentif circulaire ajouré volumineux, confectionnées avec des perles de rocaille dorées et orange corail, ainsi que des perles de Murano facettées brillantes. Chariana Artesanal"
+        }
+      }
     }
   ],
   "textos": {
@@ -1991,22 +2018,7 @@
       "pt": "Chariana Nova"
     }
   },
-  "borradores": [
-    {
-      "id": 67,
-      "nombre": "",
-      "col": "tierradentro",
-      "cat": "Aretes",
-      "precio": 0,
-      "precioOld": null,
-      "img": "prod-67-mwvjk4a1.jpg",
-      "badge": "nuevo",
-      "estrellas": 5,
-      "stock": 5,
-      "desc": "",
-      "i18n": {}
-    }
-  ],
+  "borradores": [],
   "categorias": [
     {
       "nombre": "Aretes",
