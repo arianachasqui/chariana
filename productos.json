@@ -1852,6 +1852,37 @@
       "stock": 57,
       "desc": "Pulsera artesanal tejidos a mano con topo redondo y colgante floral en relieve con centro de rosa nacarada blanca, elaborados con mostacillas blancas y doradas. Chariana Artesanal",
       "i18n": {}
+    },
+    {
+      "id": 77,
+      "nombre": "Set Oasis — Chariana Artesanal",
+      "col": "contemporanea",
+      "cat": "Sets",
+      "precio": 55000,
+      "precioOld": 60000,
+      "img": "prod-77-mwvjk4a1.jpg",
+      "badge": "nuevo",
+      "estrellas": 5,
+      "stock": 5,
+      "desc": "Conjunto artesanal tejido a mano compuesto por collar con cordón en mostacilla dorada, frente curvo tejido con remate colgante facetado y un par de topos a juego, elaborados en mostacillas doradas con muranos facetadas en tonos turquesa y grises ahumados. Chariana Artesanal",
+      "i18n": {
+        "en": {
+          "nombre": "Oasis Set — Chariana Artesanal",
+          "desc": "Handwoven artisanal set consisting of a necklace with a cord in gold-tone seed beads, a curved front woven with a faceted pendant, and a matching pair of stud earrings made with gold-tone seed beads and faceted Murano beads in shades of turquoise and smoky gray. Chariana Artesanal"
+        },
+        "it": {
+          "nombre": "Set Oasis — Chariana Artesanal",
+          "desc": "Set artigianale tessuto a mano composto da collana con cordino in perline dorate, parte anteriore curva tessuta con ciondolo sfaccettato e un paio di orecchini a lobo coordinati, realizzati in perline dorate con murrine sfaccettate nei toni del turchese e del grigio fumé. Chariana Artesanal"
+        },
+        "fr": {
+          "nombre": "Ensemble Oasis — Chariana Artesanal",
+          "desc": "Ensemble artisanal tissé à la main composé d'un collier avec cordon en perles de rocaille dorées, d'un devant incurvé tissé avec un pendentif à facettes et d'une paire de boucles d'oreilles assorties, réalisées en perles de rocaille dorées avec des perles de Murano à facettes dans des tons turquoise et gris fumé. Chariana Artesanal"
+        },
+        "pt": {
+          "nombre": "Conjunto Oasis — Chariana Artesanal",
+          "desc": "Conjunto artesanal tecido à mão, composto por colar com cordão de miçangas douradas, parte frontal curva tecida com acabamento pendente facetado e um par de brincos de botão combinando, feitos de miçangas douradas com muranos facetados em tons de turquesa e cinza esfumaçado. Chariana Artesanal"
+        }
+      }
     }
   ],
   "textos": {
@@ -1907,20 +1938,6 @@
       "precio": 0,
       "precioOld": null,
       "img": "prod-67-mwvjk4a1.jpg",
-      "badge": "nuevo",
-      "estrellas": 5,
-      "stock": 5,
-      "desc": "",
-      "i18n": {}
-    },
-    {
-      "id": 77,
-      "nombre": "",
-      "col": "tierradentro",
-      "cat": "Aretes",
-      "precio": 0,
-      "precioOld": null,
-      "img": "prod-77-mwvjk4a1.jpg",
       "badge": "nuevo",
       "estrellas": 5,
       "stock": 5,
