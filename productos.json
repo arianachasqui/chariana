@@ -2035,6 +2035,37 @@
           "desc": "Set artigianale tessuto a mano composto da una catenina dorata con ciondolo a forma di rombo allungato e un paio di orecchini pendenti con perno quadrato in rilievo, realizzati con perline bianche, marrone scuro e tonalità ambrate. Chariana"
         }
       }
+    },
+    {
+      "id": 104,
+      "nombre": "Set Geometría Blanca — Chariana Artesanal",
+      "col": "contemporanea",
+      "cat": "Sets",
+      "precio": 65000,
+      "precioOld": 68000,
+      "img": "prod-104-mxiejq3o.jpg",
+      "badge": "nuevo",
+      "estrellas": 5,
+      "stock": 1,
+      "desc": "Conjunto artesanal tejido a mano compuesto por cadena fina dorada con dije colgante geométrico alargado y par de aretes colgantes con topo cuadrado en relieve, elaborados con mostacillas blancas, negras, doradas y detalle central claro. Chariana Artesanal",
+      "i18n": {
+        "en": {
+          "nombre": "White Geometry Set — Chariana Artesanal",
+          "desc": "Handcrafted woven set consisting of a fine gold-tone chain with an elongated geometric pendant and a pair of drop earrings with an embossed square stud, made with white, black and gold-tone beads and a clear central detail. Chariana Artesanal"
+        },
+        "it": {
+          "nombre": "Set Geometria Bianco — Chariana Artesanal",
+          "desc": "Set artigianale tessuto a mano composto da una catenina dorata sottile con ciondolo geometrico allungato e un paio di orecchini pendenti con perno quadrato in rilievo, realizzati con perline bianche, nere e dorate e dettaglio centrale chiaro. Chariana Artesanal"
+        },
+        "fr": {
+          "nombre": "Ensemble Géométrie Blanc — Chariana Artesanal",
+          "desc": "Parure artisanale tissée à la main composée d'une chaîne fine dorée avec pendentif géométrique allongé et d'une paire de boucles d'oreilles pendantes avec clou carré en relief, réalisées avec des perles blanches, noires, dorées et un détail central clair. Chariana Artesanal"
+        },
+        "pt": {
+          "nombre": "Conjunto Geometria Branca — Chariana Artesanal",
+          "desc": "Conjunto artesanal tecido à mão, composto por corrente fina dourada com pingente geométrico alongado e par de brincos pendentes com topo quadrado em relevo, confeccionados com miçangas brancas, pretas e douradas e detalhe central claro. Chariana Artesanal"
+        }
+      }
     }
   ],
   "textos": {
@@ -2104,20 +2135,6 @@
       "precio": 0,
       "precioOld": null,
       "img": "prod-103-mxiejq3o.jpg",
-      "badge": "nuevo",
-      "estrellas": 5,
-      "stock": 5,
-      "desc": "",
-      "i18n": {}
-    },
-    {
-      "id": 104,
-      "nombre": "",
-      "col": "tierradentro",
-      "cat": "Aretes",
-      "precio": 0,
-      "precioOld": null,
-      "img": "prod-104-mxiejq3o.jpg",
       "badge": "nuevo",
       "estrellas": 5,
       "stock": 5,
