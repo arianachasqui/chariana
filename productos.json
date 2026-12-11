@@ -2231,7 +2231,36 @@
       "pt": "Chariana Nova"
     }
   },
-  "borradores": [],
+  "borradores": [
+    {
+      "id": 108,
+      "nombre": "",
+      "col": "tierradentro",
+      "cat": "Aretes",
+      "precio": 0,
+      "precioOld": null,
+      "img": "prod-108-mxifnm35.jpg",
+      "badge": "nuevo",
+      "estrellas": 5,
+      "stock": 5,
+      "desc": "",
+      "i18n": {}
+    },
+    {
+      "id": 109,
+      "nombre": "",
+      "col": "tierradentro",
+      "cat": "Aretes",
+      "precio": 0,
+      "precioOld": null,
+      "img": "prod-109-mxifnm35.jpg",
+      "badge": "nuevo",
+      "estrellas": 5,
+      "stock": 5,
+      "desc": "",
+      "i18n": {}
+    }
+  ],
   "categorias": [
     {
       "nombre": "Aretes",
