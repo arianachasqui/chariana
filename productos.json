@@ -2208,6 +2208,37 @@
           "desc": "Spilla artigianale tessuta a mano a forma di ghirlanda natalizia con fiocco superiore e murano sfaccettato al centro, realizzata con perle bianche, murano sfaccettato nei toni del verde e perline dorate, rosse e verdi. Chariana Artesanal"
         }
       }
+    },
+    {
+      "id": 109,
+      "nombre": "Aretes Papá Noel — Chariana Artesanal",
+      "col": "contemporanea",
+      "cat": "Aretes",
+      "precio": 35000,
+      "precioOld": 40000,
+      "img": "prod-109-mxifnm35.jpg",
+      "badge": "nuevo",
+      "estrellas": 5,
+      "stock": 1,
+      "desc": "Aretes artesanales largos tejidos a mano con diseño de Papá Noel, topo metálico dorado redondo y flecos con remate dorado, elaborados con mostacillas rojas, blancas, rosa claro y negras. Chariana Artesanal",
+      "i18n": {
+        "en": {
+          "nombre": "Santa Claus Earrings — Chariana Artesanal",
+          "desc": "Long handmade earrings woven by hand with a Santa Claus design, round gold metallic stud and fringes with gold trim, made with red, white, light pink and black seed beads. Chariana Artesanal"
+        },
+        "it": {
+          "nombre": "Orecchini Babbo Natale — Chariana Artesanal",
+          "desc": "Orecchini artigianali lunghi tessuti a mano con motivo di Babbo Natale, perla metallica dorata rotonda e frange con finitura dorata, realizzati con perline rosse, bianche, rosa chiaro e nere. Chariana Artesanal"
+        },
+        "fr": {
+          "nombre": "Boucles d’oreilles Père Noël — Chariana Artesanal",
+          "desc": "Boucles d'oreilles artisanales longues tissées à la main avec motif Père Noël, top métallique doré rond et franges avec finition dorée, confectionnées avec des perles de rocaille rouges, blanches, rose clair et noires. Chariana Artesanal"
+        },
+        "pt": {
+          "nombre": "Brincos de Papai Noel — Chariana Artesanal",
+          "desc": "Brincos longos artesanais tecidos à mão com design de Papai Noel, topo metálico dourado redondo e franjas com acabamento dourado, feitos com miçangas vermelhas, brancas, rosa-claras e pretas. Chariana Artesanal"
+        }
+      }
     }
   ],
   "textos": {
@@ -2254,22 +2285,7 @@
       "pt": "Chariana Nova"
     }
   },
-  "borradores": [
-    {
-      "id": 109,
-      "nombre": "",
-      "col": "tierradentro",
-      "cat": "Aretes",
-      "precio": 0,
-      "precioOld": null,
-      "img": "prod-109-mxifnm35.jpg",
-      "badge": "nuevo",
-      "estrellas": 5,
-      "stock": 5,
-      "desc": "",
-      "i18n": {}
-    }
-  ],
+  "borradores": [],
   "categorias": [
     {
       "nombre": "Aretes",
