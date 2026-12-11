@@ -1914,6 +1914,37 @@
           "desc": "Conjunto artesanal tecido à mão, composto por colar com cordão de miçangas brancas, parte frontal curva tecida com acabamento pendente e um par de brincos de botão combinando, feitos com miçangas brancas e douradas com murano facetado em tons de cinza esfumaçado. Chariana Artesanal"
         }
       }
+    },
+    {
+      "id": 82,
+      "nombre": "Set Rosa Encanto  Guayacan Rosado— Chariana Artesanal",
+      "col": "contemporanea",
+      "cat": "Sets",
+      "precio": 115000,
+      "precioOld": 120000,
+      "img": "prod-82-mwvjk4a1.jpg",
+      "badge": "nuevo",
+      "estrellas": 5,
+      "stock": 1,
+      "desc": "Conjunto artesanal tejido a mano compuesto por gargantilla rígida dorada con dije floral en relieve y par de aretes colgantes con topo superior, elaborados con mostacillas rosadas, doradas y nacaradas con centro facetado. Chariana Artesanal",
+      "i18n": {
+        "en": {
+          "nombre": "Pink Charm Set  Pink Guayacán — Chariana Artesanal",
+          "desc": "Handwoven artisan set consisting of a rigid gold-tone choker with an embossed floral pendant and a pair of drop earrings with top studs, made with pink, gold-tone and pearlescent beads with a faceted center. Chariana Artesanal"
+        },
+        "it": {
+          "nombre": "Set Rosa Incanto Guayacan Rosa — Chariana Artesanal",
+          "desc": "Set artigianale tessuto a mano composto da girocollo rigido dorato con ciondolo floreale in rilievo e paio di orecchini pendenti con perno superiore, realizzati con perline rosa, dorate e color madreperla con centro sfaccettato. Chariana Artesanal"
+        },
+        "fr": {
+          "nombre": "Ensemble Rose Enchantement Guayacan Rosé – Chariana Artesanal",
+          "desc": "Parure artisanale tissée à la main composée d'un collier ras-du-cou rigide doré avec pendentif floral en relief et d'une paire de boucles d'oreilles pendantes avec fermoir clou, réalisées avec des perles de rocaille roses, dorées et nacrées avec centre facetté. Chariana Artesanal"
+        },
+        "pt": {
+          "nombre": "Conjunto Rosa Encanto Guayacan Rosado – Chariana Artesanal",
+          "desc": "Conjunto artesanal tecido à mão, composto por gargantilha rígida dourada com pingente floral em relevo e par de brincos pendentes com topo superior, confeccionados com contas rosadas, douradas e peroladas com centro facetado. Chariana Artesanal"
+        }
+      }
     }
   ],
   "textos": {
@@ -1969,20 +2000,6 @@
       "precio": 0,
       "precioOld": null,
       "img": "prod-67-mwvjk4a1.jpg",
-      "badge": "nuevo",
-      "estrellas": 5,
-      "stock": 5,
-      "desc": "",
-      "i18n": {}
-    },
-    {
-      "id": 82,
-      "nombre": "",
-      "col": "tierradentro",
-      "cat": "Aretes",
-      "precio": 0,
-      "precioOld": null,
-      "img": "prod-82-mwvjk4a1.jpg",
       "badge": "nuevo",
       "estrellas": 5,
       "stock": 5,
