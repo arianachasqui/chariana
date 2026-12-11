@@ -1883,6 +1883,37 @@
           "desc": "Conjunto artesanal tecido à mão, composto por colar com cordão de miçangas douradas, parte frontal curva tecida com acabamento pendente facetado e um par de brincos de botão combinando, feitos de miçangas douradas com muranos facetados em tons de turquesa e cinza esfumaçado. Chariana Artesanal"
         }
       }
+    },
+    {
+      "id": 78,
+      "nombre": "Set Brisa Blanca — Chariana Artesanal",
+      "col": "contemporanea",
+      "cat": "Sets",
+      "precio": 55000,
+      "precioOld": 60000,
+      "img": "prod-78-mwvjk4a1.jpg",
+      "badge": "nuevo",
+      "estrellas": 5,
+      "stock": 5,
+      "desc": "Conjunto artesanal tejido a mano compuesto por collar con cordón en mostacilla blanca, frente curvo tejido con remate colgante y un par de topos a juego, elaborados en mostacillas blancas y doradas con murano facetados en tonos grises ahumados. Chariana Artesanal",
+      "i18n": {
+        "en": {
+          "nombre": "White Breeze Set — Chariana Artesanal",
+          "desc": "Handwoven artisanal set consisting of a cord necklace with white seed beads, a curved front woven with a dangling pendant, and a matching pair of stud earrings, made with white and gold seed beads and faceted Murano beads in smoky gray tones. Chariana Artesanal"
+        },
+        "it": {
+          "nombre": "Set Brezza Bianca — Chariana Artesanal",
+          "desc": "Set artigianale tessuto a mano composto da collana con cordino in perline bianche, parte anteriore curva tessuta con ciondolo e un paio di orecchini a bottone coordinati, realizzati con perline bianche e dorate con murano sfaccettato nei toni del grigio fumé. Chariana Artesanal"
+        },
+        "fr": {
+          "nombre": "Ensemble Brise blanche — Chariana Artesanal",
+          "desc": "Ensemble artisanal tissé à la main composé d’un collier avec cordon en perles de rocaille blanches, d’un devant incurvé tissé avec un élément pendant et d’une paire de boucles d’oreilles assorties, réalisées en perles de rocaille blanches et dorées avec du verre de Murano facetté dans des tons gris fumé. Chariana Artesanal"
+        },
+        "pt": {
+          "nombre": "Conjunto Brisa Branca — Chariana Artesanal",
+          "desc": "Conjunto artesanal tecido à mão, composto por colar com cordão de miçangas brancas, parte frontal curva tecida com acabamento pendente e um par de brincos de botão combinando, feitos com miçangas brancas e douradas com murano facetado em tons de cinza esfumaçado. Chariana Artesanal"
+        }
+      }
     }
   ],
   "textos": {
@@ -1938,20 +1969,6 @@
       "precio": 0,
       "precioOld": null,
       "img": "prod-67-mwvjk4a1.jpg",
-      "badge": "nuevo",
-      "estrellas": 5,
-      "stock": 5,
-      "desc": "",
-      "i18n": {}
-    },
-    {
-      "id": 78,
-      "nombre": "",
-      "col": "tierradentro",
-      "cat": "Aretes",
-      "precio": 0,
-      "precioOld": null,
-      "img": "prod-78-mwvjk4a1.jpg",
       "badge": "nuevo",
       "estrellas": 5,
       "stock": 5,
