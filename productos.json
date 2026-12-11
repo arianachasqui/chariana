@@ -2012,6 +2012,29 @@
           "i18n": {}
         }
       ]
+    },
+    {
+      "id": 105,
+      "nombre": "Set Hojas  Moca y Ámbar — Chariana Artesanal",
+      "col": "contemporanea",
+      "cat": "Sets",
+      "precio": 58000,
+      "precioOld": 60000,
+      "img": "prod-105-mxiejq3o.jpg",
+      "badge": "nuevo",
+      "estrellas": 5,
+      "stock": 2,
+      "desc": "Conjunto artesanal tejido a mano compuesto por cadena fina dorada con dije colgante en forma de rombo alargado y par de aretes colgantes con topo cuadrado en relieve, elaborados con mostacillas blancas, café oscuro y tonos ámbar. Chariana",
+      "i18n": {
+        "en": {
+          "nombre": "Set of Mocha and Amber Sheets — Chariana Artesanal",
+          "desc": "Handcrafted set consisting of a fine gold-tone chain with an elongated diamond-shaped pendant and a pair of drop earrings with an embossed square stud, made with white, dark brown and amber-tone seed beads. Chariana"
+        },
+        "it": {
+          "nombre": "Set Foglie  Moka e Ambra — Chariana Artesanal",
+          "desc": "Set artigianale tessuto a mano composto da una catenina dorata con ciondolo a forma di rombo allungato e un paio di orecchini pendenti con perno quadrato in rilievo, realizzati con perline bianche, marrone scuro e tonalità ambrate. Chariana"
+        }
+      }
     }
   ],
   "textos": {
@@ -2095,20 +2118,6 @@
       "precio": 0,
       "precioOld": null,
       "img": "prod-104-mxiejq3o.jpg",
-      "badge": "nuevo",
-      "estrellas": 5,
-      "stock": 5,
-      "desc": "",
-      "i18n": {}
-    },
-    {
-      "id": 105,
-      "nombre": "",
-      "col": "tierradentro",
-      "cat": "Aretes",
-      "precio": 0,
-      "precioOld": null,
-      "img": "prod-105-mxiejq3o.jpg",
       "badge": "nuevo",
       "estrellas": 5,
       "stock": 5,
