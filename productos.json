@@ -2097,6 +2097,37 @@
           "desc": "Brincos artesanais tecidos à mão com topo quadrado em relevo e pingente geométrico alongado tipo losango, confeccionados com contas brancas, douradas, pretas e cinza metálico. Chariana Artesanal"
         }
       }
+    },
+    {
+      "id": 103,
+      "nombre": "Set Plumas  Perlado — Chariana Artesanal",
+      "col": "tierradentro",
+      "cat": "Sets",
+      "precio": 65000,
+      "precioOld": 69000,
+      "img": "prod-103-mxiejq3o.jpg",
+      "badge": "nuevo",
+      "estrellas": 5,
+      "stock": 1,
+      "desc": "Conjunto artesanal tejido a mano compuesto por cadena fina dorada con dije colgante simétrico alargado y par de aretes colgantes rematados con topo de madera oscura en forma de corazón, elaborados con mostacillas blancas, doradas y tonos rosa viejo. Chariana Artesanal",
+      "i18n": {
+        "en": {
+          "nombre": "Pearl Feather Set — Chariana Artesanal",
+          "desc": "Handcrafted set consisting of a fine gold-tone chain with an elongated symmetrical pendant and a pair of drop earrings finished with a dark wood heart-shaped bead, made with white, gold-tone and dusky pink seed beads. Chariana Artesanal"
+        },
+        "it": {
+          "nombre": "Set Piume Perlato — Chariana Artesanal",
+          "desc": "Set artigianale tessuto a mano composto da una catenina dorata con ciondolo simmetrico allungato e un paio di orecchini pendenti rifiniti con un elemento in legno scuro a forma di cuore, realizzati con perline bianche, dorate e in tonalità rosa antico. Chariana Artesanal"
+        },
+        "fr": {
+          "nombre": "Ensemble de plumes nacrées — Chariana Artesanal",
+          "desc": "Ensemble artisanal tissé à la main composé d’une chaîne fine dorée avec un pendentif symétrique allongé et d’une paire de boucles d’oreilles pendantes ornées d’un élément en bois foncé en forme de cœur, réalisées avec des perles de rocaille blanches, dorées et dans des tons rose ancien. Chariana Artesanal"
+        },
+        "pt": {
+          "nombre": "Conjunto de penas peroladas — Chariana Artesanal",
+          "desc": "Conjunto artesanal tecido à mão composto por corrente fina dourada com pingente simétrico alongado e par de brincos pendentes finalizados com topo de madeira escura em forma de coração, confeccionados com miçangas brancas, douradas e em tons de rosa antigo. Chariana Artesanal"
+        }
+      }
     }
   ],
   "textos": {
@@ -2152,20 +2183,6 @@
       "precio": 0,
       "precioOld": null,
       "img": "prod-101-mxiejq3o.jpg",
-      "badge": "nuevo",
-      "estrellas": 5,
-      "stock": 5,
-      "desc": "",
-      "i18n": {}
-    },
-    {
-      "id": 103,
-      "nombre": "",
-      "col": "tierradentro",
-      "cat": "Aretes",
-      "precio": 0,
-      "precioOld": null,
-      "img": "prod-103-mxiejq3o.jpg",
       "badge": "nuevo",
       "estrellas": 5,
       "stock": 5,
