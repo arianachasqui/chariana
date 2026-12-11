@@ -2155,6 +2155,33 @@
           "desc": "Parure artisanale tissée à la main composée d’une chaîne fine dorée avec pendentif rectangulaire vertical et d’une paire de clous d’oreilles carrés en relief, confectionnés avec des perles de rocaille noires, dorées et noires. Chariana Artesanal"
         }
       }
+    },
+    {
+      "id": 101,
+      "nombre": "Set Aura Blanca — Chariana Artesanal",
+      "col": "contemporanea",
+      "cat": "Sets",
+      "precio": 48000,
+      "precioOld": 50000,
+      "img": "prod-101-mxiejq3o.jpg",
+      "badge": "nuevo",
+      "estrellas": 5,
+      "stock": 1,
+      "desc": "Conjunto artesanal tejido a mano compuesto por cadena fina dorada con dije ovalado calado y par de aretes colgantes florales con gancho dorado, elaborados con mostacillas beige , doradas y detalles nacarados. Chariana Artesanal",
+      "i18n": {
+        "en": {
+          "nombre": "White Aura Set — Chariana Artesanal",
+          "desc": "Handcrafted set consisting of a fine gold-tone chain with an openwork oval pendant and a pair of floral drop earrings with a gold-tone hook, made with beige and gold-tone beads and pearlescent details. Chariana Artesanal"
+        },
+        "it": {
+          "nombre": "Set Aura Bianca — Chariana Artesanal",
+          "desc": "Set artigianale tessuto a mano composto da una catenina sottile dorata con ciondolo ovale traforato e un paio di orecchini pendenti a forma di fiore con gancio dorato, realizzati con perline beige, dorate e dettagli in madreperla. Chariana Artesanal"
+        },
+        "fr": {
+          "nombre": "Ensemble Aura Blanche — Chariana Artesanal",
+          "desc": "Ensemble artisanal tissé à la main composé d'une chaîne fine dorée avec un pendentif ovale ajouré et d'une paire de boucles d'oreilles pendantes florales avec un crochet doré, réalisées avec des perles de rocaille beiges, dorées et des détails nacrés. Chariana Artesanal"
+        }
+      }
     }
   ],
   "textos": {
@@ -2201,22 +2228,7 @@
       "pt": "Chariana Nova"
     }
   },
-  "borradores": [
-    {
-      "id": 101,
-      "nombre": "",
-      "col": "tierradentro",
-      "cat": "Aretes",
-      "precio": 0,
-      "precioOld": null,
-      "img": "prod-101-mxiejq3o.jpg",
-      "badge": "nuevo",
-      "estrellas": 5,
-      "stock": 5,
-      "desc": "",
-      "i18n": {}
-    }
-  ],
+  "borradores": [],
   "categorias": [
     {
       "nombre": "Aretes",
